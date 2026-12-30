@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>高原コード｜タップで応援！筋トレカウンター</title>
+<meta name="description" content="高原コードのAndroidアプリ「タップで応援！筋トレカウンター」の紹介、お問い合わせ、プライバシーポリシー。">
+<link rel="stylesheet" href="site.css"></head>
+<body class="detail">
+<header><a href="index.html" class="brand">
+<svg width="44" height="38" viewBox="0 0 48 40" aria-hidden="true"><circle cx="34" cy="10" r="7" fill="#ed9651"/><path fill="#15604d" d="M1 34 18 6l8 14 5-5 16 19H34L18 18 9 34Z"/><path d="M14 34 19 25 28 34Z" fill="#72a187"/></svg>高原コード</a>
+<nav><a href="index.html#about">アプリ一覧</a><a href="#try">声を試す</a><a href="#support">お問い合わせ</a></nav></header>
+<main><section class="hero">
+<div class="wrap intro">
+<div><div class="status">Android アプリ <span>公開準備中</span></div>
+<h1>タップで応援！<span>筋トレカウンター</span></h1>
+<p class="lead">腕立て伏せを1回したら、画面を1タップ。<br>好きなトレーナーが、声で回数を数えてくれます。</p><a class="cta" href="#try">応援ボイスを聴いてみる　↓</a></div>
+<div class="cast"><img src="01.webp" alt="こはる"><img src="02.webp" alt="あおい"><img src="03.webp" alt="しおり"></div></div></section>
+<section class="wrap trial" id="try"><div><h2>今日は誰に応援してもらう？</h2>
+<p>顔を選ぶと応援の声が流れます。カウンターを10回タップすると、選んだ人の声で「10回」が聞けます。</p>
+<div class="people"><button type="button" data-id="01" aria-pressed="true" aria-label="こはるの声を聴く"><img src="01.webp" loading="lazy" alt=""><span>▶ こはる</span></button>
+<button type="button" data-id="02" aria-pressed="false" aria-label="あおいの声を聴く"><img src="02.webp" loading="lazy" alt=""><span>▶ あおい</span></button>
+<button type="button" data-id="03" aria-pressed="false" aria-label="しおりの声を聴く"><img src="03.webp" loading="lazy" alt=""><span>▶ しおり</span></button>
+<button type="button" data-id="04" aria-pressed="false" aria-label="れいの声を聴く"><img src="04.webp" loading="lazy" alt=""><span>▶ れい</span></button>
+<button type="button" data-id="05" aria-pressed="false" aria-label="ミリアの声を聴く"><img src="05.webp" loading="lazy" alt=""><span>▶ ミリア</span></button>
+<button type="button" data-id="06" aria-pressed="false" aria-label="みさとの声を聴く"><img src="06.webp" loading="lazy" alt=""><span>▶ みさと</span></button>
+<button type="button" data-id="07" aria-pressed="false" aria-label="ひなの声を聴く"><img src="07.webp" loading="lazy" alt=""><span>▶ ひな</span></button>
+<button type="button" data-id="08" aria-pressed="false" aria-label="はるかの声を聴く"><img src="08.webp" loading="lazy" alt=""><span>▶ はるか</span></button>
+<button type="button" data-id="09" aria-pressed="false" aria-label="ももかの声を聴く"><img src="09.webp" loading="lazy" alt=""><span>▶ ももか</span></button>
+<button type="button" data-id="10" aria-pressed="false" aria-label="りおの声を聴く"><img src="10.webp" loading="lazy" alt=""><span>▶ りお</span></button></div>
+<div class="player"><span id="sample" role="status">こはるを選択中</span><button id="stop" type="button">音声を停止</button></div></div>
+<div class="demo">
+<p class="bubble" id="message">ここで10回、試してみよう！</p>
+<button class="counter" type="button" id="tap" aria-label="体験カウンターを1回増やす">
+<svg width="46" height="26" viewBox="0 0 34 24" aria-hidden="true"><path fill="currentColor" d="M1 5h5v14H1zM8 1h5v22H8zM13 10h8v4h-8zM21 1h5v22h-5zM28 5h5v14h-5z"/></svg>
+<b id="count" aria-live="polite">0</b><small id="label">タップして ＋1 回</small></button>
+<button class="reset" type="button" id="reset">体験をリセット</button></div></section>
+<section class="wrap features" id="about"><h2>今日の運動を、明日の楽しみに。</h2>
+<div class="cols">
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13v6m6-12v18m6-22v26m6-21v16m6-12v8"/></svg><h3>声で選ぶ、今日の応援役</h3><p>優しく迎えてくれるこはる、テンポよく数えるあおい、そっと見守るしおり。静かに運動したいときは、声をオフにできます。</p></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="21" rx="4"/><circle cx="20" cy="12" r="2.5"/><path d="m5 23 7-8 7 8 4-4 5 5"/></svg><h3>運動のあとに届く一枚</h3><p>セットを終えるとイラストがランダムで登場。いっしょに運動を続けて親密度が上がると、新しい写真や小話を楽しめます。</p></article>
+<article><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4v24h22M12 23v-7m6 7V8m6 15V12"/></svg><h3>前回の記録を振り返る</h3><p>種目ごとに回数やセット、重量をスマホに記録。表計算用のCSVに書き出したり、機種変更のためにバックアップを作ったりできます。</p></article>
+</div></section>
+<section class="wrap price"><h2>基本無料・広告なし・月額料金なし</h2><p>こはる、あおい、しおりの3人と、運動記録の全機能を無料で使えます。ほかの7人は声を試聴してから、好きな人を1人ずつ追加できます。日本での予定価格は1人180円の買い切りです。</p></section>
+<section id="support" class="wrap contact"><div><h2>お問い合わせ</h2><p>高原コードのアプリに関するご質問はこちらへ。運動記録の添付は不要です。</p></div><a href="mailto:kogencode.support@gmail.com">kogencode.support@gmail.com</a></section>
+</main>
+<footer><span>© 高原コード</span><a href="privacy.html">アプリのプライバシーポリシー</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+let n=0,selected="01";
+const voice=new Audio();
+function play(path){
+ voice.pause();
+ voice.src=path;
+ voice.play().catch(err=>{if(err.name!=='AbortError')el('sample').textContent='音声を再生できませんでした';});
+}
+document.querySelectorAll('[data-id]').forEach(btn=>btn.onclick=()=>{
+ selected=btn.dataset.id;
+ document.querySelectorAll('[data-id]').forEach(b=>b.setAttribute('aria-pressed',String(b===btn)));
+ el('sample').textContent=btn.querySelector('span').textContent.slice(2)+'を選択中';
+ play(selected+'.wav');
+});
+el('stop').onclick=()=>voice.pause();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)voice.pause()});
+function show(v){
+ n=v;
+ if(n===10)play(selected+'-10.wav');
+ if(!n)voice.pause();
+ el('count').textContent=n;
+ el('message').textContent=n===10?'10回達成！ お疲れさま！':n===0?'ここで10回、試してみよう！':n<5?'その調子！':n===5?'半分まで来たよ！':'あと'+(10-n)+'回！';
+ el('label').textContent=n===10?'もう一度試す':'タップして ＋1 回';
+ el('tap').setAttribute('aria-label',n===10?'もう一度試す':'体験カウンターを1回増やす');
+}
+el('tap').onclick=()=>show(n===10?0:n+1);
+el('reset').onclick=()=>show(0);
+</script>
+</body></html>
+
