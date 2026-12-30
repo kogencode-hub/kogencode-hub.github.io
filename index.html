@@ -3,81 +3,149 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f5f8f2">
+<meta name="theme-color" content="#faf9f6">
 <title>高原コード KOGEN CODE｜続ける毎日を、ちょっと楽しく。</title>
 <meta name="description" content="高原コードは毎日の小さな習慣を支えるアプリを作っています。Androidアプリ「タップで応援！筋トレカウンター」の紹介・試聴・お問い合わせ。">
 <style>
-:root{--ink:#163b33;--muted:#4d655c;--green:#175c4a;--cream:#fffaf0;--line:#d5dfd6;--paper:#f5f8f2;--max:1120px}
+:root{
+  --paper:#faf9f6;
+  --ink:#292c28;
+  --muted:#62645e;
+  --accent:#465b43;
+  --line:#deddd6;
+  --max:1000px;
+}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.8 "Yu Gothic","Yu Gothic UI",Meiryo,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #c56a20;outline-offset:5px;border-radius:4px}
-img{display:block;max-width:100%;height:auto}.wrap{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
-header{background:#f5f8f2;border-bottom:1px solid #dce5d9}.head{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;gap:12px;align-items:center;font-size:22px;font-weight:800;letter-spacing:.08em}.brand svg{width:44px;height:auto;flex:none}.brand small{display:block;font:700 10px/1.2 Arial,sans-serif;letter-spacing:.22em;color:#628074}.brand mark{color:var(--ink);background:none}
-nav{display:flex;align-items:center;gap:26px;font-weight:700;font-size:14px}nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:5px;color:var(--green)}
-.hero{isolation:isolate;position:relative;overflow:hidden;background:linear-gradient(145deg,#edf5ed 2%,#f7f7e9 64%,#fff2d5);border-bottom:1px solid var(--line)}
-.land{position:absolute;inset:auto 0 0;height:100%;width:100%;z-index:-1;opacity:.88}.hero:before{content:"";position:absolute;right:13%;top:13%;width:clamp(90px,13vw,180px);aspect-ratio:1;border-radius:50%;background:#ffd68a;z-index:-2}
-.hero-inner{padding:clamp(65px,9vw,120px) 0 clamp(120px,17vw,205px);max-width:var(--max)}
-.eyebrow{display:flex;align-items:center;gap:12px;letter-spacing:.17em;font-weight:800;color:var(--green);font-size:11px;line-height:1.5}
-.eyebrow:before{content:"";display:inline-block;width:34px;height:2px;background:#c08b49}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(42px,6.2vw,79px);font-weight:800;line-height:1.27;letter-spacing:-.06em;margin:19px 0 24px}
-h1 span{display:block;color:var(--green)}.lead{color:#38574d;font-size:clamp(16px,1.7vw,19px);max-width:37rem;line-height:1.95}
-.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;gap:16px;padding:12px 22px;border:1px solid var(--green);background:var(--green);color:white;min-height:50px;border-radius:999px;font-size:15px;font-weight:800;transition:background .18s,transform .18s}.btn:hover{background:#124635;transform:translateY(-1px)}
-.hero .btn{margin-top:29px}.arrow{font-size:19px;line-height:1}.tag{display:inline-flex;align-items:center;gap:7px;border-radius:100px;background:#e7eee5;color:#255b48;padding:5px 12px;font-weight:700;font-size:12px}.tag:before{content:"";width:7px;height:7px;border-radius:50%;background:#7eaa84}.tag.pending{background:#fff0d0;color:#78501c}.tag.pending:before{background:#d8993f}
-.section-top{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:23px}.section-top h2,.support h2{font-size:clamp(27px,3.3vw,38px);line-height:1.35;margin-top:7px;letter-spacing:-.035em}.section-top p{font-size:14px;color:var(--muted)}
-.catalog{padding:67px 0 54px}.showcase{display:grid;grid-template-columns:1.03fr 1fr;overflow:hidden;border:1px solid var(--line);border-radius:24px;background:#fff;box-shadow:0 12px 36px #143b3310}
-.visual{position:relative;min-width:0;min-height:370px;overflow:hidden;display:grid;align-content:end;justify-items:center;background:radial-gradient(circle at 64% 17%,#fff5d8 0%,transparent 48%),linear-gradient(145deg,#d3e5d8,#e9f0df)}
-.visual:before{content:"";position:absolute;inset:auto -20% -48% -20%;height:70%;background:#8db39b;border-radius:50%;opacity:.45}
-.visual .strap{position:absolute;left:25px;top:22px;font-size:12px;font-weight:800;letter-spacing:.14em;color:#285b4b;border-bottom:1px solid #87a595;padding-bottom:6px;z-index:2}
-.cast-row{display:flex;align-items:end;justify-content:center;width:100%;height:100%;padding:62px 12px 0;position:relative}.cast-row img{width:43%;height:300px;max-width:none;object-fit:contain;object-position:center bottom;flex:none;filter:drop-shadow(0 8px 8px #1b3e3520);margin:0 -6%;z-index:1}.cast-row img:nth-child(2){width:46%;height:330px;z-index:2}.cast-row img:first-child{transform:rotate(-3deg)}.cast-row img:last-child{transform:rotate(3deg)}
-.showcase-copy{padding:clamp(27px,4vw,48px);display:flex;flex-direction:column;justify-content:center;min-width:0}.labels{display:flex;gap:8px;flex-wrap:wrap}.showcase h3{font-size:clamp(25px,3vw,36px);line-height:1.4;margin:18px 0 14px;letter-spacing:-.04em}.showcase h3 small{display:block;font-size:.64em;font-weight:700;letter-spacing:0;color:var(--muted)}.showcase p{font-size:15px;color:var(--muted)}.showcase .btn{align-self:flex-start;margin-top:25px}.simple{margin-top:13px;color:var(--green);font-size:14px;font-weight:800;text-decoration:underline;text-underline-offset:4px;align-self:flex-start}
-.features{margin-top:25px;display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.feature{padding:24px;display:grid;gap:9px;background:#fff;border:1px solid var(--line);border-radius:18px}.feature .num{font:700 12px/1.2 Arial,sans-serif;color:#9c602a;letter-spacing:.14em}.feature h3{font-size:18px;line-height:1.45}.feature p{color:var(--muted);font-size:14px}
-.support{padding:38px 0 62px}.support-panel{display:flex;justify-content:space-between;align-items:center;gap:26px;background:#e8f0e5;border:1px solid #cfdcce;border-radius:22px;padding:32px clamp(24px,4vw,42px)}.support h2{font-size:26px}.support p{font-size:14px;color:var(--muted);margin-top:10px}.support-links{display:flex;align-items:stretch;flex-direction:column;gap:8px;min-width:min(285px,100%)}.support-links a{border-radius:12px;border:1px solid #b4cbb7;background:#fff;padding:12px 17px;color:var(--green);font-size:14px;font-weight:800;overflow-wrap:anywhere;display:flex;justify-content:space-between;gap:9px}.support-links a:hover{border-color:var(--green);background:#f7fbf7}
-footer{border-top:1px solid var(--line);padding:27px 0 37px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}.foot a{font-weight:700}
-@media(max-width:760px){.wrap{width:calc(100% - 32px)}.head{min-height:72px;gap:10px}.brand{font-size:18px;gap:6px}.brand svg{width:36px}.brand small{font-size:8px}nav{gap:14px;font-size:12px}nav a:first-child{display:none}.hero-inner{padding:56px 0 124px}.hero:before{top:10%;right:7%;opacity:.8}.land{height:72%}h1{font-size:clamp(35px,9vw,54px);margin:18px 0}.lead{font-size:15px;max-width:29rem}.hero .btn{margin-top:22px}.catalog{padding:39px 0 25px}.section-top{align-items:start;flex-direction:column;gap:8px;margin-bottom:17px}.showcase{grid-template-columns:1fr;border-radius:19px}.visual{min-height:245px}.cast-row{padding-top:48px}.cast-row img{height:225px}.cast-row img:nth-child(2){height:250px}.visual .strap{left:18px;top:12px;font-size:10px}.showcase-copy{padding:23px 22px}.showcase h3{margin:15px 0 10px}.btn{font-size:14px;min-height:48px}.showcase .btn,.hero .btn{max-width:100%;min-width:0}.features{grid-template-columns:1fr;gap:10px;margin-top:17px}.feature{padding:17px 20px;gap:5px}.support{padding:24px 0 35px}.support-panel{align-items:stretch;flex-direction:column;gap:18px;padding:24px 19px}.support-links{min-width:0}.foot{justify-content:flex-start;flex-direction:column;align-items:flex-start}}
-@media(max-width:380px){nav{gap:8px;font-size:11px}.brand{font-size:16px}.visual{min-height:218px}.cast-row img{height:190px}.cast-row img:nth-child(2){height:214px}}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 "Yu Gothic","Yu Gothic UI",Meiryo,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+h1,h2,h3,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+img{display:block;max-width:100%;height:auto}
+.wrap{width:min(var(--max),calc(100% - 64px));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.head{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-block;flex:none;font-size:23px;line-height:1.3;font-weight:700;letter-spacing:.065em}
+.brand small{display:block;font:400 10px/1.6 Arial,sans-serif;letter-spacing:.18em;color:var(--muted);margin-top:4px}
+nav{display:flex;align-items:center;gap:29px;font-size:14px;color:var(--muted)}
+nav a:hover,footer a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+.hero{padding:76px 0 57px}
+.hero h1{font-size:clamp(30px,4.6vw,49px);font-weight:700;line-height:1.5;letter-spacing:.025em;margin-bottom:20px}
+.hero .lead{max-width:43rem;color:var(--muted);font-size:16px;line-height:2.1}
+.catalog{border-top:1px solid var(--line);padding:36px 0 49px}
+.section-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:19px}
+.section-top h2,.support h2{font-size:23px;line-height:1.5;font-weight:700;letter-spacing:.025em}
+.section-top p{font-size:13px;color:var(--muted)}
+.showcase{display:grid;grid-template-columns:1fr 1.03fr;gap:38px;align-items:center;background:#fff;border:1px solid var(--line);padding:26px}
+.visual{min-width:0;background:#efeee8;overflow:hidden;display:grid;align-content:center;min-height:260px}
+.cast-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:0;min-width:0}
+.cast-row img{width:100%;height:clamp(160px,22vw,270px);object-fit:contain;object-position:center bottom}
+.showcase-copy{min-width:0;padding:5px 7px 6px 0}
+.labels{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:var(--muted);font-size:12px}
+.labels .tag+.tag:before{content:"・";margin-right:8px;color:#88867e}
+.showcase h3{font-size:clamp(23px,2.8vw,30px);line-height:1.5;letter-spacing:.015em;margin:9px 0 13px;font-weight:700}
+.showcase h3 small{display:block;font-size:.66em;color:var(--muted);font-weight:500}
+.showcase p{font-size:15px;color:var(--muted);line-height:1.95}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:10px 17px;min-height:45px;border:1px solid var(--accent);border-radius:4px;background:var(--accent);color:#fff;font-size:14px;font-weight:600;transition:background .16s}
+.btn:hover{background:#344832}
+.simple{display:inline-block;color:var(--accent);font-size:13px;text-decoration:underline;text-underline-offset:4px}
+.simple:hover{text-decoration-thickness:2px}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;margin-top:30px}
+.feature{border-top:1px solid var(--line);padding-top:16px}
+.feature h3{font-size:16px;font-weight:700;line-height:1.6;margin-bottom:6px}
+.feature p{font-size:14px;line-height:1.9;color:var(--muted)}
+.support{border-top:1px solid var(--line);padding:31px 0 52px;display:grid;grid-template-columns:1fr auto;gap:25px;align-items:start}
+.support p{font-size:14px;color:var(--muted);margin-top:9px}
+.support-links{font-size:14px;line-height:1.8}
+.support-links a{display:block;color:var(--accent);text-decoration:underline;text-underline-offset:4px;padding:4px 0;overflow-wrap:anywhere}
+.support-links small{display:block;font-size:12px;color:var(--muted);text-decoration:none}
+footer{border-top:1px solid var(--line);padding:21px 0 33px;color:var(--muted);font-size:12px}
+.foot{display:flex;justify-content:space-between;align-items:baseline;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){
+  .wrap{width:calc(100% - 36px)}
+  .head{min-height:74px;gap:10px}
+  .brand{font-size:20px}
+  .brand small{font-size:9px;letter-spacing:.14em}
+  nav{gap:13px;font-size:12px}
+  nav a:last-child{display:none}
+  .hero{padding:44px 0 35px}
+  .hero h1{font-size:clamp(26px,7vw,36px);margin-bottom:12px;line-height:1.55}
+  .hero .lead{font-size:15px;line-height:1.95}
+  .catalog{padding:24px 0 34px}
+  .section-top{margin-bottom:13px}
+  .section-top h2,.support h2{font-size:21px}
+  .section-top p{display:none}
+  .showcase{grid-template-columns:1fr;gap:18px;padding:14px}
+  .visual{min-height:0}
+  .cast-row img{height:clamp(150px,47vw,250px)}
+  .showcase-copy{padding:1px 5px 9px}
+  .showcase h3{margin:8px 0 10px}
+  .actions{gap:11px;margin-top:17px}
+  .features{grid-template-columns:1fr;margin-top:22px;gap:15px}
+  .feature{padding-top:13px}
+  .support{grid-template-columns:1fr;gap:14px;padding:22px 0 35px}
+  .foot{align-items:flex-start;flex-direction:column;gap:6px}
+}
+@media(max-width:350px){.wrap{width:calc(100% - 28px)}.brand{font-size:18px}nav{gap:9px;font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap head">
-<a href="index.html" class="brand" aria-label="高原コード ホーム"><svg width="44" height="38" viewBox="0 0 48 40" aria-hidden="true"><circle cx="34" cy="10" r="7" fill="#ed9651"/><path fill="#15604d" d="M1 34 18 6l8 14 5-5 16 19H34L18 18 9 34Z"/><path d="M14 34 19 25 28 34Z" fill="#72a187"/></svg><span>高原コード<small>KOGEN CODE</small></span></a>
-<nav aria-label="メインナビゲーション"><a href="#about">アプリ一覧</a><a href="#support">お問い合わせ</a><a href="privacy.html">プライバシー</a></nav>
-</div></header>
+<header>
+  <div class="wrap head">
+    <a href="index.html" class="brand" aria-label="高原コード ホーム">高原コード<small>KOGEN CODE</small></a>
+    <nav aria-label="メインナビゲーション">
+      <a href="#about">アプリ一覧</a>
+      <a href="#support">お問い合わせ</a>
+      <a href="privacy.html">プライバシー</a>
+    </nav>
+  </div>
+</header>
 <main>
-<section class="hero" aria-labelledby="hero-title">
-<svg class="land" viewBox="0 0 1440 560" preserveAspectRatio="none" aria-hidden="true">
-<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e2f1ec"/><stop offset="1" stop-color="#fff3d4"/></linearGradient><g id="fir"><path d="M0 0-12 26H-6L-17 46H-9L-22 67H22L9 46H17L6 26H12Z"/><path d="M-2 64H2V78H-2Z"/></g></defs>
-<g fill="white" opacity=".76"><path d="M690 128q6-18 32-15 23-46 65-8 36-8 46 23Z"/><path d="M1236 240q4-17 39-18 14-38 51-17 28-12 44 14 24-3 31 21Z"/></g>
-<path fill="#b2d1bc" d="m0 459 160-54 93 32 209 47 242-125 68 21 132-69 84 12 135-86 98 76 58-31 161 74v204H0Z"/>
-<path fill="#88b59b" d="M0 426Q146 458 284 494T640 463Q800 370 933 406T1223 365Q1345 295 1440 328V560H0Z"/>
-<path fill="#518d75" d="M0 474Q200 452 379 516T756 513Q874 447 1067 469T1440 403V560H0Z"/>
-<g fill="#417f68"><use href="#fir" transform="translate(1315 391) scale(.8)"/><use href="#fir" transform="translate(1350 365) scale(1.2)"/><use href="#fir" transform="translate(1400 344) scale(1.4)"/><use href="#fir" transform="translate(64 414) scale(1.1)"/><use href="#fir" transform="translate(99 434) scale(.8)"/></g>
-<path fill="#255f51" d="M0 497Q190 500 397 547T884 539Q1125 487 1440 468V560H0Z"/>
-</svg>
-<div class="wrap hero-inner">
-<p class="eyebrow">KOGEN CODE &nbsp;｜&nbsp; APP STUDIO</p>
-<h1 id="hero-title">続ける毎日を、<span>ちょっと楽しく。</span></h1>
-<p class="lead">高原コードは、毎日の小さな習慣を支えるアプリを作っています。<br>いつもの時間に、少しの楽しさと使いやすさを。</p>
-<a class="btn" href="#about">アプリを見てみる <span class="arrow" aria-hidden="true">↓</span></a>
-</div></section>
-<section class="wrap catalog" id="about" aria-labelledby="apps-title">
-<div class="section-top"><div><p class="eyebrow">OUR APP</p><h2 id="apps-title">高原コードのアプリ</h2></div><p>毎日を楽しくする、小さな道具。</p></div>
-<div class="showcase">
-<div class="visual"><div class="strap">TAP &amp; CHEER</div><div class="cast-row" aria-label="応援役のこはる、あおい、しおり"><img src="01.webp" alt="こはる" decoding="async"><img src="02.webp" alt="あおい" decoding="async"><img src="03.webp" alt="しおり" decoding="async"></div></div>
-<div class="showcase-copy">
-<div class="labels"><span class="tag">Android</span><span class="tag pending">公開準備中</span></div>
-<h3>タップで応援！<small>筋トレカウンター</small></h3>
-<p>筋トレを1回したら、画面を1タップ。好きな応援役が声で数え、回数やセット・重量を記録。保存した記録は、自分が使っているAIで振り返りや目標づくりにも活用できます。</p>
-<a class="btn" href="tapcheer.html">アプリの紹介を見る <span class="arrow" aria-hidden="true">→</span></a>
-<a class="simple" href="tapcheer.html#try">10人の応援ボイスを試してみる →</a>
-</div></div>
-<div class="features" aria-label="アプリの特徴">
-<div class="feature"><div class="num">01 / VOICE</div><h3>今日は誰に応援してもらう？</h3><p>好きな応援役の声と一緒に、自分のペースで運動。</p></div>
-<div class="feature"><div class="num">02 / RECORD &amp; AI</div><h3>記録をAIと一緒に振り返る</h3><p>運動履歴をCSVで保存し、AIに聞くための質問文をコピー。普段使っているAIに渡して、継続や目標設定のヒントに。</p></div>
-<div class="feature"><div class="num">03 / PRIVACY</div><h3>運動記録はスマホの中に</h3><p>アプリが記録をAIへ自動送信することはありません。共有する内容は自分で選べます。</p></div>
-</div></section>
-<section class="wrap support" id="support"><div class="support-panel"><div><p class="eyebrow">SUPPORT</p><h2>お問い合わせ</h2><p>高原コードのアプリに関するご質問はこちらへ。<br>運動記録やバックアップファイルの添付は不要です。</p></div>
-<div class="support-links"><a href="mailto:kogencode.support@gmail.com"><span>メールで問い合わせる<br><small>kogencode.support@gmail.com</small></span><span aria-hidden="true">↗</span></a><a href="privacy.html"><span>プライバシーポリシー</span><span aria-hidden="true">→</span></a></div></div></section>
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <h1 id="hero-title">続ける毎日を、<br>ちょっと楽しく。</h1>
+    <p class="lead">高原コードは、毎日の小さな習慣を支えるアプリを作っています。<br>使いやすくて、気がつけば毎日手に取っている。そんなアプリを目指しています。</p>
+  </section>
+  <section class="wrap catalog" id="about" aria-labelledby="apps-title">
+    <div class="section-top">
+      <h2 id="apps-title">アプリ紹介</h2>
+      <p>開発中のアプリ</p>
+    </div>
+    <div class="showcase">
+      <div class="visual">
+        <div class="cast-row" aria-label="応援役のこはる、あおい、しおり">
+          <img src="01.webp" alt="こはる" decoding="async">
+          <img src="02.webp" alt="あおい" decoding="async">
+          <img src="03.webp" alt="しおり" decoding="async">
+        </div>
+      </div>
+      <div class="showcase-copy">
+        <div class="labels"><span class="tag">Android</span><span class="tag">公開準備中</span></div>
+        <h3>タップで応援！<small>筋トレカウンター</small></h3>
+        <p>筋トレを1回したら、画面を1タップ。好きな応援役が声で数え、回数やセット・重量を記録します。保存した記録は、普段使っているAIで振り返りや目標づくりにも活用できます。</p>
+        <div class="actions">
+          <a class="btn" href="tapcheer.html">アプリの紹介を見る <span aria-hidden="true">→</span></a>
+          <a class="simple" href="tapcheer.html#try">10人の応援ボイスを試す</a>
+        </div>
+      </div>
+    </div>
+    <div class="features" aria-label="アプリの特徴">
+      <div class="feature"><h3>声で応援してもらう</h3><p>好きな応援役の声と一緒に、自分のペースで運動できます。</p></div>
+      <div class="feature"><h3>記録をAIと振り返る</h3><p>運動履歴をCSVで保存し、AIに聞くための質問文もコピーできます。</p></div>
+      <div class="feature"><h3>運動記録はスマホの中に</h3><p>アプリからAIへの自動送信はありません。共有する内容は自分で選べます。</p></div>
+    </div>
+  </section>
+  <section class="wrap support" id="support">
+    <div>
+      <h2>お問い合わせ</h2>
+      <p>高原コードのアプリに関するご質問はこちらへ。<br>運動記録やバックアップファイルの添付は不要です。</p>
+    </div>
+    <div class="support-links">
+      <a href="mailto:kogencode.support@gmail.com">メールで問い合わせる<small>kogencode.support@gmail.com</small></a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </div>
+  </section>
 </main>
 <footer><div class="wrap foot"><span>© 高原コード / KOGEN CODE</span><a href="privacy.html">タップで応援！のプライバシーポリシー</a></div></footer>
 </body>
